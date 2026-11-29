@@ -40,7 +40,7 @@ short_title: The CNeuroMod Dataset
 | Ana Fernanda Ponce | [0000-0001-7142-0975](https://orcid.org/0000-0001-7142-0975) | Université Paris-Saclay, Inria, CEA, Palaiseau, France |
 | Motahareh Pourrahimi | [0009-0007-3337-0138](https://orcid.org/0009-0007-3337-0138) | McGill University, Montréal, Canada; Mila – Quebec AI Institute, Montréal, Canada |
 | Pierre Rainville | [0000-0001-9801-757X](https://orcid.org/0000-0001-9801-757X) | Département de stomatologie, Université de Montréal, Montréal, Canada; Centre de Recherche de l'Institut Universitaire de Gériatrie de Montréal (CRIUGM), Montréal, Canada |
-| Pravish Sainath |  | Department of Computer Science and Operations Research (DIRO), University of Montréal, Montréal, Canada; Mila – Quebec AI Institute, Montréal, Canada |
+| Pravish Sainath | [0000-0002-2469-3142](https://orcid.org/0000-0002-2469-3142) | Department of Computer Science and Operations Research (DIRO), University of Montréal, Montréal, Canada; Mila – Quebec AI Institute, Montréal, Canada |
 | Katja Seeliger | [0000-0002-5343-0595](https://orcid.org/0000-0002-5343-0595) | Max Planck Institute for Human Cognitive and Brain Sciences, Leipzig, Germany |
 | Bertrand Thirion | [0000-0001-5018-7895](https://orcid.org/0000-0001-5018-7895) | Inria, CEA, Université Paris-Saclay, Palaiseau, France |
 | Mariya Toneva | [0000-0002-2407-9871](https://orcid.org/0000-0002-2407-9871) | Max Planck Institute for Software Systems, Saarbrücken, Germany |
