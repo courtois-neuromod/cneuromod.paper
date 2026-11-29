@@ -25,7 +25,6 @@ short_title: The CNeuroMod Dataset
 | Elizabeth DuPre | [0000-0003-1358-196X](https://orcid.org/0000-0003-1358-196X) | Department of Psychology, University of Montréal, Montréal, Canada; Centre de Recherche de l'Institut Universitaire de Gériatrie de Montréal (CRIUGM), Montréal, Canada |
 | Nicolas Farrugia | [0000-0002-1159-3513](https://orcid.org/0000-0002-1159-3513) | IMT Atlantique, France |
 | Eddy Fortier | [0000-0001-9459-8717](https://orcid.org/0000-0001-9459-8717) | Department of Psychology, Université de Montréal, Montréal, Canada; Centre de Recherche de l'Institut Universitaire de Gériatrie de Montréal (CRIUGM), Montréal, Canada |
-| Marie-France Fourcade |  | [MISSING: affiliation] |
 | Maëlle Freteault | [0009-0003-7950-0744](https://orcid.org/0009-0003-7950-0744) | IMT Atlantique, France |
 | Adrian Fuente | [0000-0003-3736-5057](https://orcid.org/0000-0003-3736-5057) | Centre de Recherche de l'Institut Universitaire de Gériatrie de Montréal (CRIUGM), Montréal, Canada; School of Speech-Language Pathology and Audiology, University of Montréal, Montréal, Canada |
 | Alessandro T. Gifford | [0000-0002-8923-9477](https://orcid.org/0000-0002-8923-9477) | Freie Universität Berlin, Berlin, Germany |
@@ -40,7 +39,7 @@ short_title: The CNeuroMod Dataset
 | Ana Fernanda Ponce | [0000-0001-7142-0975](https://orcid.org/0000-0001-7142-0975) | Université Paris-Saclay, Inria, CEA, Palaiseau, France |
 | Motahareh Pourrahimi | [0009-0007-3337-0138](https://orcid.org/0009-0007-3337-0138) | McGill University, Montréal, Canada; Mila – Quebec AI Institute, Montréal, Canada |
 | Pierre Rainville | [0000-0001-9801-757X](https://orcid.org/0000-0001-9801-757X) | Département de stomatologie, Université de Montréal, Montréal, Canada; Centre de Recherche de l'Institut Universitaire de Gériatrie de Montréal (CRIUGM), Montréal, Canada |
-| Pravish Sainath |  | Department of Computer Science and Operations Research (DIRO), University of Montréal, Montréal, Canada; Mila – Quebec AI Institute, Montréal, Canada |
+| Pravish Sainath | [0000-0002-2469-3142](https://orcid.org/0000-0002-2469-3142) | Department of Computer Science and Operations Research (DIRO), University of Montréal, Montréal, Canada; Mila – Quebec AI Institute, Montréal, Canada |
 | Katja Seeliger | [0000-0002-5343-0595](https://orcid.org/0000-0002-5343-0595) | Max Planck Institute for Human Cognitive and Brain Sciences, Leipzig, Germany |
 | Bertrand Thirion | [0000-0001-5018-7895](https://orcid.org/0000-0001-5018-7895) | Inria, CEA, Université Paris-Saclay, Palaiseau, France |
 | Mariya Toneva | [0000-0002-2407-9871](https://orcid.org/0000-0002-2407-9871) | Max Planck Institute for Software Systems, Saarbrücken, Germany |

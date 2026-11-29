@@ -91,7 +91,6 @@ project:
           affiliations:
           - Department of Psychology, Université de Montréal, Montréal, Canada
           - Centre de Recherche de l'Institut Universitaire de Gériatrie de Montréal (CRIUGM), Montréal, Canada
-        - name: Marie-France Fourcade
         - name: Maëlle Freteault
           orcid: 0009-0003-7950-0744
           affiliations:
@@ -160,6 +159,7 @@ project:
           - Département de stomatologie, Université de Montréal, Montréal, Canada
           - Centre de Recherche de l'Institut Universitaire de Gériatrie de Montréal (CRIUGM), Montréal, Canada
         - name: Pravish Sainath
+          orcid: 0000-0002-2469-3142
           affiliations:
           - Department of Computer Science and Operations Research (DIRO), University of Montréal, Montréal, Canada
           - Mila – Quebec AI Institute, Montréal, Canada
