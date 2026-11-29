@@ -16,7 +16,6 @@
 - **Elizabeth DuPre**: Data curation (floc, langlocalizer, retinotopy, things); Formal analysis (emotion-videos, things); Investigation (floc, retinotopy, things); Software (floc, langlocalizer, retinotopy, things); Validation (floc, hcptrt, movie10, retinotopy, things); Writing – review & editing (paper, langlocalizer, things).
 - **Nicolas Farrugia**: Conceptualization (mutemusic); Methodology (mutemusic); Supervision (mutemusic); Writing – review & editing (paper).
 - **Eddy Fortier**: Formal analysis (hearing); Investigation (hearing); Methodology (hearing); Project administration (hearing); Software (hearing); Visualization (hearing); Writing – original draft (hearing); Writing – review & editing (paper, hearing).
-- **Marie-France Fourcade**: Data curation (gamepad); Investigation (gamepad); Writing – review & editing (paper).
 - **Maëlle Freteault**: Conceptualization (mutemusic); Data curation (friends, mario, mario3, mariostars, mutemusic); Formal analysis (mutemusic); Investigation (friends, mario, mario3, mariostars, mutemusic); Methodology (mutemusic); Software (mutemusic); Validation (friends); Writing – original draft (mutemusic); Writing – review & editing (paper).
 - **Adrian Fuente**: Conceptualization (hearing); Investigation (hearing); Methodology (hearing); Supervision (hearing); Writing – review & editing (paper, hearing).
 - **Alessandro T. Gifford**: Conceptualization (ood); Data curation (ood); Methodology (ood); Validation (ood); Writing – review & editing (paper).
