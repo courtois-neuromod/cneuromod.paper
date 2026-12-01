@@ -103,6 +103,12 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \ifxetexorluatex
   \RequirePackage{unicode-math}
+  % CNeuroMod: emoji used in the text (maturity badges, category icons) are missing from
+  % Open Sans and were silently dropped; fall back to Noto Color Emoji (needs that font).
+  \ifluatex
+    \directlua{luaotfload.add_fallback('cneuromodemoji', {'NotoColorEmoji:mode=harf;'})}
+    \defaultfontfeatures+{RawFeature={fallback=cneuromodemoji}}
+  \fi
   \RequirePackage[default]{opensans}
   % \setmonofont[Scale=MatchUppercase]{Latin Modern Mono}
   % XITSMath is really STIX. Really.

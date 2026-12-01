@@ -7,6 +7,7 @@ This is a scientific article about the Courtois NeuroMod (CNeuroMod) dataset, wr
 - Dependencies are managed with **uv** (`pyproject.toml`).
 - The book is built with **Jupyter Book v2**, using MyST markdown.
 - The CLI syntax is `jupyter book XXX` (with a space), not `jupyter-book XXX`.
+- The PDF uses a patched copy of the lapreprint template in `templates/lapreprint/` (changes marked `% CNeuroMod:`). It needs LuaLaTeX and the **Noto Color Emoji** font (e.g. `fonts-noto-color-emoji`): emoji in the text fall back to it, and without it they are silently dropped.
 - Always prefix commands with `uv run`: `uv run jupyter book build ...`
 - In `paper/*.md`, write comments as MyST `%` lines (at the start of a line), never `<!-- -->`: book-theme ≥ 2 renders HTML comments as visible text.
 
