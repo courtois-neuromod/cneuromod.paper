@@ -173,7 +173,7 @@ authors:
 # END authors (generated)
 ---
 
-# The Courtois NeuroMod (CNeuroMod) Dataset: Intensive Neuroimaging Across Diverse Naturalistic and Controlled Tasks to Train Omnimodal Models of Brain and Behaviour
+# The CNeuroMod Dataset: Intensive Neuroimaging Across Diverse Tasks to Build Omnimodal Models of Brain and Behaviour
 
 % BEGIN author notes (generated)
 \* Julie A. Boyle, Basile Pinsard and Marie St-Laurent contributed equally to this work as co-first authors. Lune Bellec is the senior and corresponding author.
