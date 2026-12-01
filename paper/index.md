@@ -21,7 +21,7 @@ short_title: The CNeuroMod Dataset
 | Simona M. Brambati | [0000-0002-9227-1443](https://orcid.org/0000-0002-9227-1443) | Department of Psychology, University of Montréal, Montréal, Canada; Centre de Recherche de l'Institut Universitaire de Gériatrie de Montréal (CRIUGM), Montréal, Canada |
 | Julien Cohen-Adad | [0000-0003-3662-9532](https://orcid.org/0000-0003-3662-9532) | NeuroPoly, Polytechnique Montréal, Montréal, Canada |
 | André Cyr |  | Unité de Neuroimagerie Fonctionnelle (UNF), Centre de Recherche de l'Institut Universitaire de Gériatrie de Montréal (CRIUGM), Montréal, Canada |
-| Emilie Dessureault |  | [MISSING: affiliation] |
+| Emilie Dessureault |  | Centre de Recherche de l'Institut Universitaire de Gériatrie de Montréal (CRIUGM), Montréal, Canada |
 | Elizabeth DuPre | [0000-0003-1358-196X](https://orcid.org/0000-0003-1358-196X) | Department of Psychology, University of Montréal, Montréal, Canada; Centre de Recherche de l'Institut Universitaire de Gériatrie de Montréal (CRIUGM), Montréal, Canada |
 | Nicolas Farrugia | [0000-0002-1159-3513](https://orcid.org/0000-0002-1159-3513) | IMT Atlantique, France |
 | Eddy Fortier | [0000-0001-9459-8717](https://orcid.org/0000-0001-9459-8717) | Department of Psychology, Université de Montréal, Montréal, Canada; Centre de Recherche de l'Institut Universitaire de Gériatrie de Montréal (CRIUGM), Montréal, Canada |
