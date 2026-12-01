@@ -19,7 +19,7 @@ project:
     - format: pdf
       template: templates/lapreprint
       # Full title (the H1 of paper/index.md, which is left out of the exports).
-      title: "The CNeuroMod Dataset: Intensive Neuroimaging Across Omnimodal Tasks to Build Individual Models of Brain and Behaviour"
+      title: "The CNeuroMod Dataset: Intensive Neuroimaging Across Diverse Tasks to Build Omnimodal Models of Individual Brains and Behaviour"
       short_title: The CNeuroMod Dataset
       # BEGIN author notes (generated)
       author_notes: "* Julie A. Boyle, Basile Pinsard and Marie St-Laurent contributed equally to this work as co-first authors. Lune Bellec is the senior and corresponding author."
@@ -213,7 +213,7 @@ project:
     # docx export takes a single article). Same articles as the PDF export.
     - format: tex
       output: _build/exports/cneuromod_paper_tex/cneuromod_paper.tex
-      title: "The CNeuroMod Dataset: Intensive Neuroimaging Across Omnimodal Tasks to Build Individual Models of Brain and Behaviour"
+      title: "The CNeuroMod Dataset: Intensive Neuroimaging Across Diverse Tasks to Build Omnimodal Models of Individual Brains and Behaviour"
       articles:
         - paper/intro.md
         - paper/data_overview.md
