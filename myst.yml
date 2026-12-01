@@ -7,6 +7,7 @@ project:
     - source_data/cneuromod.all/docs/source/cneuromod_references.bib
   plugins:
     - references.mjs
+    - code_verbatim.mjs
   options:
     source_data: source_data/cneuromod.all
   numbering:
