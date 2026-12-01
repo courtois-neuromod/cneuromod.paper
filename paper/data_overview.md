@@ -205,9 +205,7 @@ Algonauts Project 2027 Challenge, and will be released once the challenge ends.
 *Maturity:* {eval}`STATS.maturity_badge('mario_eeg')`
 
 Electroencephalography was recorded outside the scanner while participants played
-*Super Mario Bros.*
-
-*[TODO: dataset documentation pending — [cneuromod.all#65](https://github.com/courtois-neuromod/cneuromod.all/issues/65)]*
+*Super Mario Bros.* Detailed documentation of this dataset is forthcoming.
 
 ## 🔬 Taskscapes
 

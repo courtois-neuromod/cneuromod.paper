@@ -129,11 +129,12 @@ brain-tuning a multimodal audio-video model on the superior temporal sulcus duri
 `friends` improved sarcasm detection in sitcoms {cite:p}`Policzer2025-ja`. Brain
 organization can even serve as an architectural prior. The Platonic brain bridge hypothesis
 proposes that omni models, which process video, audio and text jointly, converge on
-brain-like representations {cite:p}`Zhang2026-zn`. Encoders built on such models ranked
-first on the post-challenge Algonauts 2025 leaderboard. In the other direction, Brain-MoE
-assigns the experts of a frozen omni model to the seven canonical cortical networks, trains
-each on questions labelled by the network most engaged in `friends` fMRI, and raised
-held-out accuracy in all 15 model–benchmark pairs, by 6.4 percentage points on average.
+brain-like representations. A mixture of encoders built on such models later ranked first
+on the post-challenge Algonauts 2025 out-of-distribution leaderboard. In the other direction,
+Brain-MoE assigns the experts of a frozen omni model to the seven canonical cortical
+networks, trains each on questions labelled by the network most engaged in `friends` fMRI,
+and raised held-out accuracy in all 15 model–benchmark pairs, by 6.4 percentage points on
+average {cite:p}`Zhang2026-zn`.
 
 Brain-tuning is not yet a routine recipe. During the Algonauts 2025 challenge, one team
 fine-tuned language and vision backbones on the brain data. The gains were modest, and for a
@@ -230,14 +231,13 @@ Controlled tasks complement these stimuli for language and memory. `harrypotter`
 in five CNeuroMod participants, the word-by-word reading paradigm of an existing fMRI
 dataset. Brain encoding of a computational representation of composed, "supra-word" meaning
 found that hubs thought to process lexical meaning also maintain supra-word meaning
-{cite:p}`Toneva2022-bf`, and a methods paper from the same group found its inferences
-strikingly consistent across two naturalistic fMRI datasets {cite:p}`Toneva2022-vu`. In
+{cite:p}`Toneva2022-bf`. The same group also used `movie10` (*Hidden Figures*), together with
+movie data from the HCP, to show that a causal framework for comparing brain zones gives
+consistent inferences across datasets acquired by different labs {cite:p}`Toneva2022-vu`. In
 `things`, participants performed a continuous recognition task in which each image was shown
 three times, within and across weekly sessions, and reported whether it was new or seen
 before, and how confident they were {cite:p}`St-Laurent2026-zc`. This supports the study of
 recognition memory over delays of weeks, in the same participants who watched the movies.
-
-% TODO: confirm which fMRI datasets Toneva2022-vu used.
 
 Games can be annotated without manual coding. In `shinobi` and `mario`, events such as
 player actions, kills or health losses are extracted from the emulator's memory and released
@@ -272,7 +272,7 @@ Data collection is scaling up as well. Building on CNeuroMod, the
 of the human brain" from recordings acquired during complex, interactive tasks. Funded by
 Meta with US$15M, it will collect 15,000 hours of brain activity across nine teams, with
 "a few subjects over many sessions", and release deidentified data in BIDS format.
-CNeuroMod is one of its two contributing labs, and its infrastructure of standardized
+CNeuroMod is one of the participating teams, and its infrastructure of standardized
 formats, versioned datasets and reproducible pipelines provides a template for collecting
 and sharing data at this scale.
 
@@ -393,7 +393,7 @@ should be read from the event files. The [release dashboard](https://stats.cneur
 lists, run by run, which raw BOLD, physiological recordings, fMRIPrep outputs, tSNR,
 PhysPrep outputs and parcelled timeseries are available.
 
-**Pin the release.** Report the `cneuromod.all` release used (e.g. `cneuromod-2020`), or the
+**Pin the release.** Report the `cneuromod.all` release used (e.g. `2020`), or the
 exact commit, so that the analysis can be reproduced against the same version of the
 databank.
 
