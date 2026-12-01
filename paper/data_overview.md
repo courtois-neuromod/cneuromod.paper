@@ -52,13 +52,8 @@ lower than the hours acquired; run-level availability is on the
 alongside {eval}`STATS.physiology_h()['eye tracking']` hours of eye tracking wherever the
 in-scanner eye tracker was available.
 
-Coverage is not uniform across the six participants. `sub-04` has the most limited
-footprint, missing or partial in {eval}`len(STATS.datasets_for('sub-04'))` of the
-{eval}`STATS.n_datasets` datasets, followed by `sub-05`
-({eval}`len(STATS.datasets_for('sub-05'))` datasets) and `sub-06`
-({eval}`len(STATS.datasets_for('sub-06'))` datasets); `sub-01` and `sub-03` each have a
-single gap. Beyond per-subject availability, one dataset withholds content by design:
-`friends` releases the stimuli for season 7 but keeps the corresponding fMRI responses
+Per-participant availability of each dataset is listed on the release dashboard. One
+dataset withholds content by design: `friends` releases the stimuli for season 7 but keeps the corresponding fMRI responses
 held out as an in-distribution test set for encoding-model benchmarks, including the
 Algonauts Project 2025 Challenge.
 
@@ -141,7 +136,7 @@ a story also used in the multilingual Le Petit Prince fMRI corpus {cite:p}`li202
 and in the IBC dataset {cite:p}`ponce2026`. Each participant heard the full audiobook once in
 French and once in English, in 9 sections per language over 3 sessions, with the order of
 languages counterbalanced across participants. Deep-sampled bilingual participants thus
-complement the cross-sectional corpus. `sub-06` is missing French sections 8 and 9.
+complement the cross-sectional corpus.
 
 ### narratives
 
