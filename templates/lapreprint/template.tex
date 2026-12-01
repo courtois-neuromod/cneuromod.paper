@@ -127,6 +127,7 @@
 [#- if author.orcid #] \orcidlink{[- author.orcid -]} [# endif -#]
 [-- author.affiliations|join(", ", "index") --]
 [#- if author.corresponding #] \Letter[# endif -#]
+[#- if author.equal_contributor #],*[# endif -#]
 ]{[-- author.name --]}
 [# endfor #]
 
@@ -141,6 +142,9 @@
 \metadata[]{\Letter\hspace{.5ex} For correspondence}{[- author.email -]}
 [# endif #]
 [# endfor #]
+[# if options.author_notes #]
+\metadata[]{Authors}{[-options.author_notes-]}
+[# endif #]
 [# if parts.data_availability #]
 \metadata[]{Data availability}{[-parts.data_availability-]}
 [# endif #]

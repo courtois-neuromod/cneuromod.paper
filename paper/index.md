@@ -168,8 +168,14 @@ authors:
     affiliations:
     - Department of Psychology, Université de Montréal, Montréal, Canada
     - Centre de Recherche de l'Institut Universitaire de Gériatrie de Montréal (CRIUGM), Montréal, Canada
+    corresponding: true
+    email: lune.bellec@umontreal.ca
 # END authors (generated)
 ---
 
 # The Courtois NeuroMod (CNeuroMod) Dataset: Intensive Neuroimaging Across Diverse Naturalistic and Controlled Tasks to Train Omnimodal Models of Brain and Behaviour
+
+% BEGIN author notes (generated)
+\* Julie A. Boyle, Basile Pinsard and Marie St-Laurent contributed equally to this work as co-first authors. Lune Bellec is the senior and corresponding author.
+% END author notes (generated)
 

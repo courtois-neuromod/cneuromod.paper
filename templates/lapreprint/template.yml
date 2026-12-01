@@ -39,6 +39,9 @@ doc:
   - id: keywords
   - id: affiliations
 options:
+  - id: author_notes
+    type: string
+    description: CNeuroMod addition. Note on co-first, senior and corresponding authors, shown in the page-1 margin.
   - id: theme_color
     type: choice
     description: Choose between `blue` and `red` color scheme. Defaults to `blue`.
