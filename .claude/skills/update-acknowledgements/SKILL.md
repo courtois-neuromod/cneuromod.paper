@@ -27,7 +27,7 @@ This section covers who did what and who paid. It does not cover:
 
 ### 1. Read the current paper section
 
-Read `paper/acknowledgements.md` and the `## Authors` section of `paper/index.md` in full. If
+Read `paper/acknowledgements.md` and `paper/authors_extra.yaml` in full. If
 co-authors have already refined prose here — especially manually-added writing contributions
 under Author Contributions — preserve it rather than clobbering it with regenerated scaffold.
 
@@ -87,28 +87,20 @@ ethics approval (CER-VN, project number CER VN 18-19-22, renewed 2022-10-21).
 - **Author Contributions** — from the scaffold, in CRediT terms, plus a marked
   `[TODO: writing contributions]` block for the manual additions (Formal analysis and
   Resources have no all-contributors equivalent either — flag them the same way).
-- **Funding** — 6.3M CAD (2018–23, PI Bellec) Courtois Foundation donation, administered by
+- **Funding Sources** — 6.3M CAD (2018–23, PI Bellec) Courtois Foundation donation, administered by
   FIGM / CIUSSS du Centre-Sud-de-l'île-de-Montréal and Université de Montréal; CIMAQ and
   PRISME consortia. No grant numbers: do not add or flag them.
 - **Competing Interests** — default to "The authors declare no competing interests.",
   explicitly flagged for the user to confirm.
 
-### 5. Propose the ordered author list for `paper/index.md`
+### 5. Propose author-order changes
 
-`myst.yml`'s `project.authors` renders on *every* page of the book (header/footer chrome) —
-never put the full author list there. Keep it fixed at:
-
-```yaml
-authors:
-  - name: The CNeuroMod team
-```
-
-The full, ordered author list belongs only on the landing page, `paper/index.md`, under an
-`## Authors` heading: one paragraph or list, name plus affiliation in parentheses, `*` marker
-for the three shared co-first authors and a note below the list explaining the marker, `†`
-(or "corresponding author" in prose) for Bellec. Present this list as a separate, explicitly
-confirmable change before writing it — do not edit `paper/index.md` or `myst.yml` without the
-user agreeing to it.
+The author list is generated, never hand-written: `scripts/build_authors.py` writes it into the
+`authors` frontmatter of `paper/index.md` (HTML landing page) and the PDF export block of
+`myst.yml`. Never add an author table or `## Authors` section to `paper/index.md`, and never
+put the list in `project.authors` (it would render on every page). Order, co-first and
+corresponding authors live in `paper/authors_extra.yaml`; propose changes there as a separate,
+explicitly confirmable change, then run `uv run python scripts/build_authors.py`.
 
 **Core team** (fixed, user-specified — overrides `AUTHORS.md`): Julie Boyle (project
 manager), Basile Pinsard (data manager), Marie St-Laurent (data scientist), Lune Bellec
@@ -120,7 +112,9 @@ name → Lune Bellec last as senior/corresponding author.
 
 Concise, factual prose. MyST citation syntax `{cite:p}\`key\`` for any citation, using only
 keys present in `references.bib` or `cneuromod_references.bib`; flag anything else as
-`[MISSING REF: description]`. Keep the four existing section headers unchanged.
+`[MISSING REF: description]`. Keep the four existing section headers unchanged. In particular keep `## Funding Sources`: a
+section titled exactly `Funding` is pulled by the lapreprint PDF template into the page-1
+margin, where the per-dataset funder list is lost.
 
 ### 7. Present changes to the user
 

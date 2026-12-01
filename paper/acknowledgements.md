@@ -18,7 +18,9 @@ the title page.
 ```{include} _contributions.md
 ```
 
-## Funding
+% Not "Funding": the lapreprint PDF template would pull a section with that exact title
+% into the page-1 margin and drop the per-dataset funder list.
+## Funding Sources
 
 The Courtois NeuroMod project was made possible by a 6.3M CAD (2018–23, PI Bellec) donation
 from the Courtois Foundation. These funds are administered by the Fondation Institut

@@ -17,7 +17,10 @@ project:
       continue: true
   exports:
     - format: pdf
-      template: lapreprint
+      template: templates/lapreprint
+      # Full title (the H1 of paper/index.md, which is left out of the exports).
+      title: "The Courtois NeuroMod (CNeuroMod) Dataset: Intensive Neuroimaging Across Diverse Naturalistic and Controlled Tasks to Train Omnimodal Models of Brain and Behaviour"
+      short_title: The CNeuroMod Dataset
       output: exports/cneuromod_paper.pdf
       # BEGIN authors (generated)
       authors:
@@ -45,7 +48,7 @@ project:
         - name: Delphine Aguiar
           orcid: 0009-0002-1492-1970
           affiliations:
-          - Département de psychologie, Université de Montréal, Montréal, Canada
+          - Department of Psychology, Université de Montréal, Montréal, Canada
         - name: Pouya Bashivan
           orcid: 0000-0002-0296-6381
           affiliations:
@@ -145,7 +148,7 @@ project:
         - name: Marie-Ève Picard
           orcid: 0009-0001-2412-7829
           affiliations:
-          - Département de psychologie, Université de Montréal, Montréal, Canada
+          - Department of Psychology, Université de Montréal, Montréal, Canada
           - Centre de Recherche de l'Institut Universitaire de Gériatrie de Montréal (CRIUGM), Montréal, Canada
         - name: Ana Fernanda Ponce
           orcid: 0000-0001-7142-0975
@@ -188,10 +191,10 @@ project:
           - Department of Psychology, Université de Montréal, Montréal, Canada
           - Centre de Recherche de l'Institut Universitaire de Gériatrie de Montréal (CRIUGM), Montréal, Canada
       # END authors (generated)
-      # Every toc file except paper/references.md (the PDF has its own bibliography).
+      # Every toc file except paper/index.md (title and authors are on the template's title
+      # page) and paper/references.md (the PDF has its own bibliography).
       # Keep in sync with the toc below.
       articles:
-        - paper/index.md
         - paper/intro.md
         - paper/data_overview.md
         - paper/data_acquisition.md
@@ -205,8 +208,8 @@ project:
     # docx export takes a single article). Same articles as the PDF export.
     - format: tex
       output: _build/exports/cneuromod_paper_tex/cneuromod_paper.tex
+      title: "The Courtois NeuroMod (CNeuroMod) Dataset: Intensive Neuroimaging Across Diverse Naturalistic and Controlled Tasks to Train Omnimodal Models of Brain and Behaviour"
       articles:
-        - paper/index.md
         - paper/intro.md
         - paper/data_overview.md
         - paper/data_acquisition.md
