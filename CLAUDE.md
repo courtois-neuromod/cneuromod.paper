@@ -7,6 +7,7 @@ This is a scientific article about the Courtois NeuroMod (CNeuroMod) dataset, wr
 - Dependencies are managed with **uv** (`pyproject.toml`).
 - The book is built with **Jupyter Book v2**, using MyST markdown.
 - The CLI syntax is `jupyter book XXX` (with a space), not `jupyter-book XXX`.
+- The PDF uses a patched copy of the lapreprint template in `templates/lapreprint/` (changes marked `% CNeuroMod:`). It needs LuaLaTeX and the **Noto Color Emoji** font (e.g. `fonts-noto-color-emoji`): emoji in the text fall back to it, and without it they are silently dropped.
 - Always prefix commands with `uv run`: `uv run jupyter book build ...`
 - In `paper/*.md`, write comments as MyST `%` lines (at the start of a line), never `<!-- -->`: book-theme ≥ 2 renders HTML comments as visible text.
 
@@ -48,7 +49,7 @@ The path is registered in `myst.yml` under `project.options.source_data`. The su
 
 ### Authors and contributions
 
-`scripts/build_authors.py` regenerates, from `source_data/cneuromod.all` (`AUTHORS.yaml` and `*/contributors.json`), the `authors` block of the PDF export in `myst.yml` (not `project.authors`, which MyST would show in every page header) (between the `BEGIN/END authors (generated)` markers), the author table in `paper/index.md`, and `paper/_contributions.md` (the per-author CRediT recap) and `paper/_dataset_funding.md` (per-dataset funders), both included by `paper/acknowledgements.md`. Do not hand-edit those generated parts. Author order, co-first/corresponding authors and fallback affiliations live in `paper/authors_extra.yaml`. Run `uv run python scripts/build_authors.py` after bumping the submodule.
+`scripts/build_authors.py` regenerates, from `source_data/cneuromod.all` (`AUTHORS.yaml` and `*/contributors.json`), the `authors` block of the PDF export in `myst.yml` (not `project.authors`, which MyST would show in every page header) (between the `BEGIN/END authors (generated)` markers), the `authors` frontmatter of `paper/index.md` (the HTML landing page's author block), and `paper/_contributions.md` (the per-author CRediT recap) and `paper/_dataset_funding.md` (per-dataset funders), both included by `paper/acknowledgements.md`. Do not hand-edit those generated parts. Author order, co-first/corresponding authors and fallback affiliations live in `paper/authors_extra.yaml`. Run `uv run python scripts/build_authors.py` after bumping the submodule.
 
 ### Live numbers — never hardcode a statistic
 

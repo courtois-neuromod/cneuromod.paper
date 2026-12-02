@@ -8,6 +8,9 @@ first_authors:
 corresponding:
 - lunebellec
 last_author: lunebellec
+# Published in the paper: MyST needs an email to mark an author as corresponding.
+emails:
+  lunebellec: lune.bellec@umontreal.ca
 # AUTHORS.yaml ids left off this paper's author list (no reply to the round 1 co-author
 # review; Fourcade set aside 2026-11-28). Their dataset credits stay upstream in contributors.json.
 excluded_authors:

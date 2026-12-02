@@ -7,9 +7,6 @@ kernelspec:
 
 # Technical Validation
 
-[Demonstrate the quality and reliability of the data through quantitative quality metrics,
-reproducibility analyses, and comparisons against established benchmarks.]
-
 ```{code-cell} python3
 :tags: [remove-cell]
 import sys

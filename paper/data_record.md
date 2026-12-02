@@ -4,7 +4,7 @@ All CNeuroMod data are distributed as [DataLad](https://www.datalad.org/) reposi
 
 ## Repository structure
 
-`cneuromod.all` is a DataLad YODA meta-repository comprising 43 git submodules. Each experimental paradigm occupies a top-level folder (e.g., `friends/`, `hcptrt/`, `anat/`), which in turn contains independent submodules for each data component:
+`cneuromod.all` is a DataLad YODA meta-repository with one git submodule per data component. Each experimental paradigm occupies a top-level folder (e.g., `friends/`, `hcptrt/`, `anat/`), which in turn contains independent submodules for each data component:
 
 | Submodule suffix | Contents |
 |---|---|
