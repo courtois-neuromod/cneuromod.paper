@@ -12,13 +12,14 @@ last_author: lunebellec
 emails:
   lunebellec: lune.bellec@umontreal.ca
 # AUTHORS.yaml ids left off this paper's author list (no reply to the round 1 co-author
-# review; Fourcade set aside 2026-11-28). Their dataset credits stay upstream in contributors.json.
+# review; Fourcade set aside 2026-11-28; Aguiar not reached in time, 2026-12-02). Their dataset credits stay upstream in contributors.json.
 excluded_authors:
 - jeremy-bernard
 - bamal
 - oliver-contier
 - claude-godbout
 - marie-france-fourcade
+- Delphine-A-22  # not reached in round 1; removed from the preprint 2026-12-02
 fallback_affiliations:
   julieaboyle1: CRIUGM, Québec, CA
   bpinsard: CRIUGM, Québec, CA

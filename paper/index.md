@@ -23,10 +23,6 @@ authors:
     orcid: 0000-0003-2451-0470
     affiliations:
     - Inria, CEA, Université Paris-Saclay, Palaiseau, France
-  - name: Delphine Aguiar
-    orcid: 0009-0002-1492-1970
-    affiliations:
-    - Department of Psychology, Université de Montréal, Montréal, Canada
   - name: Pouya Bashivan
     orcid: 0000-0002-0296-6381
     affiliations:
