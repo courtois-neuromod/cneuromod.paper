@@ -21,6 +21,11 @@ fd_datasets = QA.datasets_ranked("fd_median")
 tsnr_subjects = QA.subjects_ranked("tsnr_median")
 tsnr_datasets = QA.datasets_ranked("tsnr_median")
 regions = QA.regions_ranked()
+no_region_tsnr = QA.without_region_tsnr
+no_region_tsnr_text = (
+    f"{join_names(no_region_tsnr)} {'has' if len(no_region_tsnr) == 1 else 'have'} no per-run tSNR maps yet"
+    if no_region_tsnr else "every dataset with BOLD MRIQC derivatives is covered"
+)
 
 from _stats import STATS
 
@@ -89,12 +94,11 @@ Tian-S3 subcortical {cite:p}`tian2020`, and Nettekoven cerebellar {cite:p}`nette
 atlas, defined in MNI space at the functional resolution, and collapsed to
 {eval}`len(regions)` region groups. This analysis covers {eval}`QA.n_runs_region_tsnr`
 runs from {eval}`len(QA.with_region_tsnr)` datasets ({eval}`join_names(QA.with_region_tsnr)`)
-and {eval}`len(QA.region_tsnr_subjects)` participants; per-run tSNR maps for the remaining
-datasets and participants were not available for this pass. Median tSNR was lowest in the
+and {eval}`len(QA.region_tsnr_subjects)` participants; {eval}`no_region_tsnr_text`. Median tSNR was lowest in the
 Limbic network ({eval}`QA.region("cortex_Limbic")` — orbitofrontal and ventral-temporal
 cortex) and in subcortical structures and cerebellum
 ({eval}`QA.region_list(["subcortex_THA", "subcortex_CAU", "subcortex_PUT", "cerebellum"])`),
-and highest in dorsal cortical networks
+and highest in the other cortical networks
 ({eval}`QA.region_list([g for g in QA.regions_ranked(descending=True) if g.startswith("cortex_") and g != "cortex_Limbic"])`).
 This ordering reflects the expected susceptibility-dropout pattern of gradient-echo EPI
 near air-tissue interfaces, a property of the acquisition geometry rather than of
@@ -237,7 +241,13 @@ sessions across {eval}`len(CONN.datasets())` datasets; unless stated otherwise, 
 analyses below use the {eval}`CONN.n_sessions("gated")` sessions from
 {eval}`len(CONN.datasets("gated"))` datasets ({eval}`join_datasets(CONN.datasets("gated"))`)
 carrying at least 30 minutes of usable data, covering all six participants. This
-30-minute gate removes {eval}`join_datasets(CONN.gated_out)` entirely.
+30-minute gate removes {eval}`join_datasets(CONN.gated_out)` entirely, and weighs most on
+the video-game datasets, where head motion is highest: after discounting high-motion volumes,
+the median `mario3` session carries {eval}`CONN.median_usable_minutes("mario3")` minutes of
+usable data, and only {eval}`CONN.gate_passing("mario3")[0]` of
+{eval}`CONN.gate_passing("mario3")[1]` `mario3` sessions (and
+{eval}`CONN.gate_passing("mariostars")[0]` of {eval}`CONN.gate_passing("mariostars")[1]`
+`mariostars` sessions) pass it.
 
 Within-subject connectome similarity in `friends` — the most task-homogeneous dataset —
 declines gently and monotonically with the number of seasons separating two sessions, the

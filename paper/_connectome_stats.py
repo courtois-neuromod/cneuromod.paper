@@ -134,6 +134,15 @@ class ConnectomeStats:
         column = "n_sessions" if gate == "all" else "n_passing"
         return sorted(self.session_gate.index[self.session_gate[column] > 0])
 
+    def gate_passing(self, dataset):
+        """(sessions passing the usable-data gate, all sessions) for one dataset."""
+        row = self.session_gate.loc[dataset]
+        return count(row["n_passing"]), count(row["n_sessions"])
+
+    def median_usable_minutes(self, dataset):
+        """Median usable duration (minutes) of a dataset's sessions, before the gate."""
+        return count(round(self.session_gate.loc[dataset, "median_usable_duration_sec"] / 60))
+
     @property
     def gated_out(self):
         """Datasets with no session above the usable-data gate."""
