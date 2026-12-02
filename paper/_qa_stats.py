@@ -154,6 +154,12 @@ class QAStats:
         return list(self.coverage.loc[self.coverage["n_runs_region_tsnr"] > 0, "dataset"])
 
     @property
+    def without_region_tsnr(self):
+        """Datasets with BOLD MRIQC runs but no run in the regional tSNR analysis."""
+        c = self.coverage
+        return list(c.loc[(c["n_runs_mriqc"] > 0) & (c["n_runs_region_tsnr"] == 0), "dataset"])
+
+    @property
     def n_runs_region_tsnr(self):
         return Text(f"{self.coverage['n_runs_region_tsnr'].sum():,}")
 

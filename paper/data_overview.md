@@ -177,9 +177,9 @@ remake included in *Super Mario All-Stars* (Nintendo, 1993), on the same 22 leve
 layouts, enemies and items are essentially unchanged, while graphics and sound are entirely
 redone for the Super Nintendo, so the dataset tests how brain and behavioural models generalize
 across visual and auditory renderings of the same game. There is no discovery phase: all
-sessions follow the `mario` practice design, with levels in pseudo-random order. Part of the
-fMRI data is withheld as the test set of the Algonauts Project 2027 Challenge, and will be
-released once the challenge ends.
+sessions follow the `mario` practice design, with levels in pseudo-random order. The dataset is
+not yet publicly released: a subset of the fMRI data will be released for the Algonauts Project
+2027 Challenge, and another subset serves as the challenge's validation set.
 
 ### mario3
 
@@ -192,8 +192,9 @@ order) was followed by a practice phase of levels in pseudo-random order. The ga
 character and core controls of `mario` but adds new mechanics, such as suits with new abilities,
 P-Switches and auto-scrolling levels, as well as longer and more varied levels, so the dataset
 tests how models generalize to new game mechanics. Unlike `mario` and `mariostars`, each life
-is stored as its own replay file. Part of the fMRI data is withheld as the test set of the
-Algonauts Project 2027 Challenge, and will be released once the challenge ends.
+is stored as its own replay file. The dataset is not yet publicly released: a subset of the
+fMRI data will be released for the Algonauts Project 2027 Challenge, and another subset serves
+as the challenge's validation set.
 
 ### mario_eeg
 

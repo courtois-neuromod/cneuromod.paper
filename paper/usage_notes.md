@@ -334,8 +334,10 @@ within-individual models and replication across individuals, but not inference o
 population-level variability, such as effects of age, sex or clinical status. Participants
 were healthy adults aged 31 to 47 at recruitment, and all were right-handed.
 
-**Held-out data.** The fMRI responses to season 7 of `friends`, and parts of `mariostars`
-and `mario3`, are withheld as test sets for benchmark challenges.
+**Held-out data.** The fMRI responses to season 7 of `friends` are withheld as a test set
+for benchmark challenges. `mariostars` and `mario3` are not yet publicly released; subsets
+of both will be released for the Algonauts Project 2027 Challenge, with other subsets serving
+as its validation set.
 
 **Session-level irregularities.** The number, order and timing of runs vary across
 participants and sessions. A few sessions deviate from the planned design: in `movie10`,
