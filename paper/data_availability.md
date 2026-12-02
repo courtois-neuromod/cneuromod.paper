@@ -9,9 +9,12 @@ annexed file content served from an Amazon S3 fileserver. The meta-dataset
 entry point: it follows YODA principles and tracks every experimental paradigm as a
 top-level folder containing independent submodules for each data component (raw BIDS,
 fMRIPrep and sMRIPrep derivatives, MRIQC reports, PhysPrep physiological derivatives,
-and dataset-specific content). Yearly release tags (e.g. `2020`) pin the state of all
-submodule pointers, so any published analysis can be reproduced against the exact
-version of the databank it used.
+and dataset-specific content). Dated release tags pin the state of all submodule
+pointers, so any published analysis can be reproduced against the exact version of the
+databank it used; this article describes release [`2026.12`](https://github.com/courtois-neuromod/cneuromod.all/releases/tag/2026.12). The source of the
+article itself, which pins `cneuromod.all` and every analysis repository behind its
+figures and statistics, is available at
+[`courtois-neuromod/cneuromod.paper`](https://github.com/courtois-neuromod/cneuromod.paper) (release [`preprint-v1`](https://github.com/courtois-neuromod/cneuromod.paper/releases/tag/preprint-v1)).
 
 ## Open access to five participants
 
