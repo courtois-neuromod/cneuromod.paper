@@ -1,5 +1,7 @@
 ---
 short_title: The CNeuroMod Dataset
+# bioRxiv preprint (version-independent DOI; v1 posted 2026-12-02)
+doi: 10.64898/2026.12.02.770826
 # BEGIN authors (generated)
 authors:
   - name: Julie A. Boyle
@@ -175,3 +177,31 @@ authors:
 \* Julie A. Boyle, Basile Pinsard and Marie St-Laurent contributed equally to this work as co-first authors. Lune Bellec is the senior and corresponding author.
 % END author notes (generated)
 
+:::{important} Preprint now on bioRxiv
+:icon: false
+This article is available as a preprint on bioRxiv:
+**[doi:10.64898/2026.12.02.770826](https://doi.org/10.64898/2026.12.02.770826)**
+([version 1](https://www.biorxiv.org/content/10.64898/2026.12.02.770826v1), posted 2 December 2026).
+Please cite the preprint when you use the CNeuroMod data or this article:
+
+> Boyle, J. A., Pinsard, B., St-Laurent, M., et al. (2026). The CNeuroMod Dataset: Intensive
+> Neuroimaging Across Diverse Tasks to Build Omnimodal Models of Individual Brains and
+> Behaviour. *bioRxiv*. https://doi.org/10.64898/2026.12.02.770826
+
+The website you are reading is rebuilt from the
+[source repository](https://github.com/courtois-neuromod/cneuromod.paper) as new data are
+released, so it can be ahead of the preprint; bioRxiv version 1 matches release
+[`preprint-v1`](https://github.com/courtois-neuromod/cneuromod.paper/releases/tag/preprint-v1).
+
+```{code-block} bibtex
+:caption: BibTeX
+@article{boyle2026cneuromod,
+  title   = {The {CNeuroMod} Dataset: Intensive Neuroimaging Across Diverse Tasks to Build Omnimodal Models of Individual Brains and Behaviour},
+  author  = {Boyle, Julie A. and Pinsard, Basile and St-Laurent, Marie and others},
+  journal = {bioRxiv},
+  year    = {2026},
+  doi     = {10.64898/2026.12.02.770826},
+  url     = {https://www.biorxiv.org/content/10.64898/2026.12.02.770826v1}
+}
+```
+:::
