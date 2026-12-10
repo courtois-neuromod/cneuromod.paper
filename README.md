@@ -1,5 +1,9 @@
 # The Courtois NeuroMod (CNeuroMod) Dataset
 
+[![bioRxiv](https://img.shields.io/badge/bioRxiv-10.64898%2F2026.12.02.770826-b31b1b)](https://doi.org/10.64898/2026.12.02.770826)
+
+Preprint: Boyle, Pinsard, St-Laurent, et al. (2026). *The CNeuroMod Dataset: Intensive Neuroimaging Across Diverse Tasks to Build Omnimodal Models of Individual Brains and Behaviour.* bioRxiv. https://doi.org/10.64898/2026.12.02.770826 ([version 1](https://www.biorxiv.org/content/10.64898/2026.12.02.770826v1) = release [`preprint-v1`](https://github.com/courtois-neuromod/cneuromod.paper/releases/tag/preprint-v1)).
+
 This repository contains the source for the CNeuroMod dataset paper, written in [MyST Markdown](https://mystmd.org) and compiled with [Jupyter Book v2](https://next.jupyterbook.org).
 
 ## Setup

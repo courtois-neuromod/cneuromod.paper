@@ -110,7 +110,7 @@ figure panels. The repositories, and the figures they generate, are:
 The manuscript itself is part of this chain. It is a Jupyter Book
 ([`courtois-neuromod/cneuromod.paper`](https://github.com/courtois-neuromod/cneuromod.paper))
 that includes each analysis repository as a git submodule; the version presented here is
-release [`preprint-v1`](https://github.com/courtois-neuromod/cneuromod.paper/releases/tag/preprint-v1), built against `cneuromod.all` release `2026.12`. No
+release [`preprint-v1`](https://github.com/courtois-neuromod/cneuromod.paper/releases/tag/preprint-v1) (bioRxiv version 1, [doi:10.64898/2026.12.02.770826](https://doi.org/10.64898/2026.12.02.770826)), built against `cneuromod.all` release `2026.12`. No
 statistic is typed into the
 text: dataset, subject and hour counts are read at build time from the tables of the
 statistics repository, which are generated from a recorded commit of `cneuromod.all`.
