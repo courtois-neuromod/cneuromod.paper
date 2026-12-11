@@ -31,6 +31,10 @@ authors:
     - Department of Physiology, McGill University, Montréal, Canada
     - Mila – Quebec AI Institute, Montréal, Canada
     - Department of Computer Science, McGill University, Montréal, Canada
+  - name: Domenic Bersch
+    orcid: 0009-0009-6235-7738
+    affiliations:
+    - Goethe University Frankfurt, Frankfurt am Main, Germany
   - name: Isil P. Bilgin
     orcid: 0000-0003-3600-7004
     affiliations:
@@ -96,6 +100,10 @@ authors:
     affiliations:
     - Max Planck Institute for Human Cognitive and Brain Sciences, Leipzig, Germany
     - Department of Medicine, Justus Liebig University Giessen, Giessen, Germany
+  - name: Peer Herholz
+    orcid: 0000-0002-9840-6257
+    affiliations:
+    - Justus Liebig University Giessen, Giessen, Germany
   - name: Takuya Ito
     orcid: 0000-0002-2060-4608
     affiliations:
