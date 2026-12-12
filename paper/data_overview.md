@@ -15,6 +15,11 @@ from pathlib import Path
 # Live dataset statistics; see paper/_stats.py. Never hardcode these numbers.
 sys.path.insert(0, str(next(p for p in (Path("paper"), Path(".")) if (p / "_stats.py").exists())))
 from _stats import STATS
+
+# The per-dataset dashboard links below are literal; fail the build if they drift from the
+# `<dataset>/dash` submodules of the pinned cneuromod.all.
+paper_dir = next(p for p in (Path("paper"), Path(".")) if (p / "_stats.py").exists())
+STATS.check_dashboard_links((paper_dir / "data_overview.md").read_text())
 ```
 
 The CNeuroMod databank comprises {eval}`STATS.n_datasets` datasets acquired across
@@ -23,6 +28,9 @@ naturalistic movie and audiobook listening, videogame play, controlled cognitive
 localizers and continuous-recognition paradigms. After summary statistics, the datasets are
 described one by one, grouped into the six cognitive categories of
 {numref}`tab-cognitive-categories`.
+Where a dataset has an interactive dashboard (see [Data Record](data_record.md)), the public
+demo is linked beneath its name; all demos are gathered at
+[dash.cneuromod.ca](https://dash.cneuromod.ca).
 
 ## Summary Statistics
 
@@ -83,7 +91,7 @@ below.
 
 ### movie10
 
-*Maturity:* {eval}`STATS.maturity_badge('movie10')`
+*Maturity:* {eval}`STATS.maturity_badge('movie10')` · *Dashboard:* [dash.cneuromod.ca/movie10](https://dash.cneuromod.ca/movie10/)
 
 Six participants watched four feature-length programmes cut into roughly ten-minute
 segments, for about 10 hours of functional data per participant {cite:p}`gifford2025algonauts`:
@@ -93,7 +101,7 @@ twice; disc one, episodes "Challenges of Life", "Reptiles and Amphibians" and "M
 
 ### friends
 
-*Maturity:* {eval}`STATS.maturity_badge('friends')`
+*Maturity:* {eval}`STATS.maturity_badge('friends')` · *Dashboard:* [dash.cneuromod.ca/friends](https://dash.cneuromod.ca/friends/)
 
 This dataset contains fMRI data acquired while six CNeuroMod participants watched
 episodes of the American sitcom *Friends* (seasons 1–7) in English, with brain responses
@@ -103,7 +111,7 @@ as a benchmark corpus for multimodal movie-encoding challenges
 
 ### ood
 
-*Maturity:* {eval}`STATS.maturity_badge('ood')`
+*Maturity:* {eval}`STATS.maturity_badge('ood')` · *Dashboard:* [dash.cneuromod.ca/ood](https://dash.cneuromod.ca/ood/)
 
 The `ood` dataset contains audiovisual stimuli that are out-of-distribution compared to
 other movie datasets, to test the generalization of brain encoding models. It comprises six
@@ -151,7 +159,7 @@ repeated three times over 12 sessions.
 
 ### shinobi
 
-*Maturity:* {eval}`STATS.maturity_badge('shinobi')`
+*Maturity:* {eval}`STATS.maturity_badge('shinobi')` · *Dashboard:* [dash.cneuromod.ca/shinobi](https://dash.cneuromod.ca/shinobi/)
 
 Four CNeuroMod participants played *Shinobi III: Return of the Ninja Master* (Sega, 1993)
 in-scanner across three levels selected for the relative homogeneity of their core
@@ -160,7 +168,7 @@ sessions before scanning, documented separately as the `shinobi/training` asset.
 
 ### mario
 
-*Maturity:* {eval}`STATS.maturity_badge('mario')`
+*Maturity:* {eval}`STATS.maturity_badge('mario')` · *Dashboard:* [dash.cneuromod.ca/mario](https://dash.cneuromod.ca/mario/)
 
 Five CNeuroMod participants played *Super Mario Bros.* (Nintendo, 1985) in-scanner across
 22 of the game's original levels, in a structured discovery phase followed by a longer
@@ -170,7 +178,7 @@ players who had already completed the game.
 
 ### mariostars
 
-*Maturity:* {eval}`STATS.maturity_badge('mariostars')`
+*Maturity:* {eval}`STATS.maturity_badge('mariostars')` · *Dashboard:* [dash.cneuromod.ca/mariostars](https://dash.cneuromod.ca/mariostars/)
 
 After completing `mario`, the same five participants played in-scanner the *Super Mario Bros.*
 remake included in *Super Mario All-Stars* (Nintendo, 1993), on the same 22 levels. Level
@@ -183,7 +191,7 @@ not yet publicly released: a subset of the fMRI data will be released for the Al
 
 ### mario3
 
-*Maturity:* {eval}`STATS.maturity_badge('mario3')`
+*Maturity:* {eval}`STATS.maturity_badge('mario3')` · *Dashboard:* [dash.cneuromod.ca/mario3](https://dash.cneuromod.ca/mario3/)
 
 After `mario` and `mariostars`, the same five participants played *Super Mario Bros. 3*
 (Nintendo, 1988) in-scanner across 80 levels of the game's eight worlds, including fortresses
@@ -217,7 +225,7 @@ Bilgin et al. (in preparation).
 
 ### Taskscape-vision (`things`)
 
-*Maturity:* {eval}`STATS.maturity_badge('things')`
+*Maturity:* {eval}`STATS.maturity_badge('things')` · *Dashboard:* [dash.cneuromod.ca/things](https://dash.cneuromod.ca/things/)
 
 Four participants completed 33–36 fMRI sessions of a continuous-recognition task with
 images drawn from 720 categories of the THINGS dataset {cite:p}`St-Laurent2026-zc`. Each
@@ -305,7 +313,7 @@ preparation), a paper separate from the one on `triplets`.
 
 ### floc
 
-*Maturity:* {eval}`STATS.maturity_badge('floc')`
+*Maturity:* {eval}`STATS.maturity_badge('floc')` · *Dashboard:* [dash.cneuromod.ca/floc](https://dash.cneuromod.ca/floc/)
 
 Four participants (`sub-01`, `sub-02`, `sub-03`, `sub-05`) completed six sessions of a
 functional localizer task designed to identify brain regions that respond preferentially
@@ -314,7 +322,7 @@ to specific stimulus categories, adapting the Stanford VPN lab's fLoc task
 
 ### retinotopy
 
-*Maturity:* {eval}`STATS.maturity_badge('retinotopy')`
+*Maturity:* {eval}`STATS.maturity_badge('retinotopy')` · *Dashboard:* [dash.cneuromod.ca/retinotopy](https://dash.cneuromod.ca/retinotopy/)
 
 Four participants completed multiple sessions of a retinotopy task adapted from
 {cite:t}`kay2013`, designed to derive population receptive field properties at the voxel level

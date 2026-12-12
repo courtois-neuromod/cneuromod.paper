@@ -46,6 +46,7 @@ All images covering the face — collected as part of the longitudinal anatomica
 | 🗺️ Mario scenes | mario |
 | 🏗️ sMRIPrep | anat |
 | 🕹️ Shinobi training | shinobi |
+| 🎛️ Dashboards | floc, friends, mario, mario3, mariostars, movie10, ood, retinotopy, shinobi, things |
 :::
 
 ### fMRIPrep
@@ -85,6 +86,24 @@ Subject-specific functional regions of interest were derived from the `floc` dat
 ### Mario scenes
 
 The 22 *Super Mario Bros.* levels used in `mario` are partitioned into 313 short scenes (≈15 per level), each annotated with game-design pattern labels, forming the atomic unit of analysis for behavioral and neural studies of gameplay.
+
+### Interactive dashboards
+
+Several datasets come with an interactive dashboard for browsing the data in a web browser. For
+the movie and videogame datasets, the dashboard is a player: it plays the stimulus video or
+the gameplay replay together with the parcellated BOLD signal on the brain, the physiological
+recordings where available, and the annotations (speech, scenes, game events, button presses),
+all on one clock. For `floc`, `retinotopy` and `things`, it is a static viewer of brain maps
+(category-selective regions, population receptive fields, and the images that most strongly
+drive each region) in volume, surface and flat-map views. Each dashboard is built by its own
+repository, `<dataset>/dash` in `cneuromod.all`, on shared code
+([`cneuromod.dash.code`](https://github.com/courtois-neuromod/cneuromod.dash.code)). Users with
+data access can build a player locally for the full dataset, at a quality reduced to keep it
+light (downscaled video, parcellated signal). A public demo of each dashboard, which for the
+players is a sample of a few short clips from one participant, is served at
+[dash.cneuromod.ca](https://dash.cneuromod.ca) with no download and no access request.
+The dashboards are a way to preview the data, not a deposit: they are live websites that
+change with the datasets.
 
 ## Data access and versioning
 

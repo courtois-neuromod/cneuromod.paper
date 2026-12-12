@@ -26,12 +26,17 @@ Usage in a paper `.md` file (the project executes code cells with a python3 kern
     ... a collection of {eval}`STATS.n_datasets` datasets ...
 """
 
+import re
 from pathlib import Path
 
 import pandas as pd
 
 OUTPUT_DATA = Path("source_data/statistics/output_data")
 COMPARISON_DATA = Path("source_data/dataset_comparison/output_data")
+CNEUROMOD_ALL = Path("source_data/cneuromod.all")
+# Public demo of a dataset's dashboard: <DASHBOARD_HUB>/<dataset>/. Mirrors `_DASH_BASE_URL`
+# in cneuromod.all's docs/source/_ext/constants.py.
+DASHBOARD_HUB = "https://dash.cneuromod.ca"
 
 PHYSIO_LABEL = {
     "ECG": "ECG",
@@ -210,6 +215,32 @@ class Stats:
     def names_with_maturity(self):
         return sorted(self.maturity_table["dataset"])
 
+    # --- dashboards -------------------------------------------------------------------
+
+    @property
+    def dashboard_datasets(self):
+        """Datasets with a dashboard, i.e. a `<dataset>/dash` submodule registered in the
+        pinned cneuromod.all, alphabetical."""
+        gitmodules = find_output_data(self.output_data, CNEUROMOD_ALL) / ".gitmodules"
+        return sorted(re.findall(r"^\s*path = ([^/\s]+)/dash\s*$", gitmodules.read_text(), re.M))
+
+    def dashboard_url(self, dataset):
+        """URL of the public demo of `dataset`'s dashboard."""
+        if dataset not in self.dashboard_datasets:
+            raise KeyError(f"{dataset!r} has no dashboard in the pinned cneuromod.all")
+        return f"{DASHBOARD_HUB}/{dataset}/"
+
+    def check_dashboard_links(self, text):
+        """Raise unless the per-dataset dashboard links written in `text` (the hub's own link
+        aside) are exactly those of `dashboard_datasets`. The links are literal in the prose
+        because {eval} cannot emit a link; this keeps them from drifting."""
+        found = sorted(set(re.findall(rf"\({re.escape(DASHBOARD_HUB)}/([^/)\s]+)/\)", text)))
+        if found != self.dashboard_datasets:
+            raise AssertionError(
+                f"dashboard links {found} do not match the dash submodules of cneuromod.all "
+                f"{self.dashboard_datasets}"
+            )
+
     # --- coverage gaps ----------------------------------------------------------------
 
     @property
@@ -271,5 +302,6 @@ if __name__ == "__main__":
     print(f"NSD images:        {COMPARISON.count('NSD', 'Images')!r} per subject")
     print(f"Narratives speech: {COMPARISON.value('Narratives', 'Speech', per_subject=False)} h total")
     print(f"maturity:          {s.maturity_counts()}")
+    print(f"dashboards:        {', '.join(s.dashboard_datasets)}")
     for subject, n in s.subjects_with_gaps():
         print(f"  {subject}: missing or partial in {n} dataset(s)")
