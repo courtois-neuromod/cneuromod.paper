@@ -83,7 +83,11 @@ from _stats import STATS
 `incomplete`, `subjects_with_gaps()`, `datasets_for(subject)` and the maturity ratings
 (`maturity`, `datasets_at(level)`, `n_at(*levels)`, `maturity_counts()`, `maturity_badge(ds)`,
 `maturity_note(ds)`, `validation_keys(ds)`, `reuse_keys(ds)`, `validated()`), read from
-`cneuromod_maturity.csv` (hand-maintained `maturity:` block of each upstream `dataset_info.yaml`). Add new quantities by
+`cneuromod_maturity.csv` (hand-maintained `maturity:` block of each upstream `dataset_info.yaml`).
+It also lists the datasets with a dashboard (`dashboard_datasets`, `dashboard_url(ds)`), read from
+the `<dataset>/dash` submodules in `source_data/cneuromod.all/.gitmodules`; the per-dataset
+dashboard links in `paper/data_overview.md` are literal (`{eval}` cannot emit a link) and
+`check_dashboard_links` fails the build if they drift. Add new quantities by
 extending the pipeline in `statistics`, not by computing them in the paper.
 
 Inline expressions are only evaluated when the build executes the kernel:

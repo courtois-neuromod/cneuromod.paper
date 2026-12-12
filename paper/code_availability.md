@@ -107,6 +107,14 @@ figure panels. The repositories, and the figures they generate, are:
 - data reuse ({numref}`fig-reuse`):
   [`courtois-neuromod/cneuromod.all.reuse_stats`](https://github.com/courtois-neuromod/cneuromod.all.reuse_stats).
 
+The interactive dashboards (see [Data Record](data_record.md)) follow the same conventions.
+The build pipeline and the player are shared code,
+[`courtois-neuromod/cneuromod.dash.code`](https://github.com/courtois-neuromod/cneuromod.dash.code);
+each dataset's dashboard is built by its own repository, `courtois-neuromod/<dataset>.dash`
+(for instance [`friends.dash`](https://github.com/courtois-neuromod/friends.dash)), registered
+as `<dataset>/dash` in `cneuromod.all`; and the hub that assembles the public demos is
+[`courtois-neuromod/cneuromod.dash`](https://github.com/courtois-neuromod/cneuromod.dash).
+
 The manuscript itself is part of this chain. It is a Jupyter Book
 ([`courtois-neuromod/cneuromod.paper`](https://github.com/courtois-neuromod/cneuromod.paper))
 that includes each analysis repository as a git submodule; the version presented here is
