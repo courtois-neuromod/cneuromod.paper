@@ -12,41 +12,37 @@ Link:
 
 Link:
 
-The innterest in brain foundation models is exploding. But just like AlexNet needed ImageNet, these advances rely on high-quality data. And although the human brain is intrinsically multimodal, constantly closing a loop between perception and action, we lack large-scale, high-quality resources capturing all these streams simultaneously.
+Interest in brain foundation models is exploding. But just as AlexNet needed ImageNet, they need data. The brain is multimodal, constantly looping between perception and action, yet no large resource captures all these streams at once.
 
 Enter the Courtois NeuroMod project (CNeuroMod).
 
-Eight years in the making, CNeuroMod is, to our knowledge, the most extensive collection of functional MRI data ever acquired in individual participants. Six people enrolled, five completed the full study, with an average of approximately 185 hours of fMRI recordings per participant. Additional EEG and MEG acquisitions are underway.
+Eight years in the making, CNeuroMod is, to our knowledge, the most extensive collection of functional MRI data ever acquired in individual participants: 953 hours across six people, up to about 185 hours each. The fMRI comes with about 500 hours of physiological recordings, 136 hours of eye tracking, and gameplay recorded with a custom MRI-compatible controller. EEG and MEG acquisitions are underway.
 
-The resource spans five major domains, with approximately, per participant:
+The resource spans five major domains. A participant who completed everything has approximately:
 
 🎬 75 hours of movies and TV shows
 📚 15 hours of stories
 🎮 45 hours of video games
 🧠 10 hours of functional localizers
-🧩 40 hours of TaskScapes, an ambitious expansion of the traditional functional localizer paradigm
+🧩 40 hours of Taskscapes, an ambitious expansion of the traditional functional localizer paradigm
 
-CNeuroMod has already fueled many advances over the past few years, notably through the Algonauts 2025 challenge, and hopefully many more through the Algonauts 2027 challenge we just released.
+This resource was built for the community. Five of our six participants went as far as requesting access to their own research data and depositing them themselves on the Canadian Open Neuroscience Platform (CONP), under a CC0 license.
 
-What we were missing was a reference paper describing the resource. We're still not quite done prepping all of the data, but we're close enough that we decided to do an early 2026-12 release:
-  [data]()
-  [docs]() 
-  [preprint]()
-  [living paper]()
-  [dashboards]()
+57 papers already use CNeuroMod, many through the Algonauts 2025 challenge, and hopefully many more will through the Algonauts 2027 challenge we just released: https://algonautsproject.com/2027/
 
-This resource was built for the community. Our participants went as far as requesting access to their own research data and depositing them themselves on the Canadian Open Neuroscience Platform (CONP), making them widely available under a CC0 license.
+Today we are sharing the reference paper and an early 2026.12 data release:
 
-Three extraordinary research professionals, Julie Boyle, Basile Pinsard and Marie St-Laurent, have dedicated eight years to this project, including more than five years full-time. Around 40 people have contributed to the experimental design, data acquisition, quality control and initial proof-of-concept studies.
+🌐 Website: https://cneuromod.ca
+📦 Data: https://github.com/courtois-neuromod/cneuromod.all/releases/tag/2026.12
+📖 Docs: https://docs.cneuromod.ca
+📄 Preprint: https://doi.org/10.64898/2026.12.02.770826
+🌱 Living paper: https://paper.cneuromod.ca
 
-We are releasing these data before we've really had a chance to explore them ourselves, because we believe this is much bigger than our lab. This has been the biggest research project I have ever undertaken, and likely the biggest I ever will.
-It really has been quite a ride, and I'm incredibly grateful.
+Three extraordinary research professionals, Julie Boyle, Basile Pinsard and Marie St-Laurent, have dedicated eight years to this project, including more than five years full-time. Around 40 people contributed to experimental design, data acquisition, quality control and proof-of-concept studies.
 
-All of this was made possible by an initial $6.3 million donation from the Courtois Foundation, followed by another $1.3 million to complete the video game component of the project and make the data accessible to the community. NSERC and IVADO are currently supporting the ongoing data preparation work.
+All of this was made possible by a 6.3M CAD donation from the Courtois Foundation, followed by another 1.3M CAD to complete the video game component and make the data accessible. NSERC and IVADO support the ongoing data preparation.
 
-I still cannot quite believe the freedom and level of support the CNeuroMod team has received to pursue this vision. I feel incredibly fortunate to have had the opportunity to lead this team.
-
-And I cannot wait to see what you all do with these data.
+These data hold far more than our lab can ever analyse. This has been the biggest research project I have ever undertaken, and likely the biggest I ever will. I cannot wait to see what you all do with these data.
 
 ## Mastodon
 
@@ -58,4 +54,4 @@ Link:
 
 | File | Alt text |
 | --- | --- |
-|  |  |
+| https://www.youtube.com/watch?v=j3f_cpPRCqg (video, "The Courtois NeuroMod dataset") |  |
