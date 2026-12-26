@@ -22,7 +22,7 @@
 - **Alessandro T. Gifford**: Conceptualization (ood); Data curation (ood); Methodology (ood); Validation (ood); Writing – review & editing (paper).
 - **Yann Harel**: Conceptualization (gamepad, mario, shinobi); Data curation (gamepad, mario, mario3, mariostars); Investigation (gamepad, mario, mario3, mariostars); Methodology (gamepad, mario, mario3, mariostars, shinobi); Validation (mario, mario3, mariostars, shinobi); Writing – review & editing (paper, shinobi).
 - **Martin N. Hebart**: Conceptualization (floc, retinotopy, things); Data curation (floc, retinotopy, things); Investigation (floc, retinotopy, things); Methodology (floc, retinotopy, things); Software (floc, retinotopy, things); Supervision (floc, retinotopy, things); Validation (floc, retinotopy, things); Writing – review & editing (paper, floc, retinotopy, things).
-- **Peer Herholz**: Conceptualization (hearing, mutemusic); Writing – review & editing (paper).
+- **Peer Herholz**: Conceptualization (hearing, mutemusic); Investigation (hearing); Methodology (hearing); Software (hearing); Writing – review & editing (paper).
 - **Takuya Ito**: Conceptualization (multfs); Methodology (multfs); Supervision (multfs); Writing – review & editing (paper, multfs).
 - **Karim Jerbi**: Methodology (gamepad); Writing – review & editing (paper).
 - **Xiaoxuan Lei**: Conceptualization (multfs); Data curation (mario, mario3, mariostars, multfs); Formal analysis (multfs); Investigation (mario, mario3, mariostars, multfs); Methodology (multfs); Software (multfs); Visualization (multfs); Writing – original draft (multfs); Writing – review & editing (paper, multfs).
