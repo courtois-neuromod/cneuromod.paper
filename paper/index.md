@@ -57,6 +57,10 @@ authors:
     orcid: 0000-0003-3662-9532
     affiliations:
     - NeuroPoly, Polytechnique Montréal, Montréal, Canada
+  - name: Oliver Contier
+    orcid: 0000-0002-2983-4709
+    affiliations:
+    - Max Planck Institute for Human Cognitive and Brain Sciences, Leipzig, Germany
   - name: André Cyr
     affiliations:
     - Unité de Neuroimagerie Fonctionnelle (UNF), Centre de Recherche de l'Institut Universitaire de Gériatrie de Montréal (CRIUGM), Montréal, Canada
