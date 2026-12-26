@@ -107,7 +107,7 @@ authors:
   - name: Peer Herholz
     orcid: 0000-0002-9840-6257
     affiliations:
-    - Justus Liebig University Giessen, Giessen, Germany
+    - Department of Computer Science, Justus Liebig University Giessen, Giessen, Germany
   - name: Takuya Ito
     orcid: 0000-0002-2060-4608
     affiliations:
