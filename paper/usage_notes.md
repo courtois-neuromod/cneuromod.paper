@@ -56,7 +56,9 @@ The benchmark has remained open after the challenge closed. MIRAGE, submitted to
 official evaluation platform after the competition, replaced the separate unimodal feature
 extractors with a single natively multimodal foundation model, and an ensemble of its
 models reached 0.323 on the held-out season and 0.227 on the out-of-distribution films,
-above the top challenge entries {cite:p}`Gokce2026-ja`.
+above the top challenge entries {cite:p}`Gokce2026-ja`. The 2027 edition of the challenge
+moves from movies to active videogame play, with models trained on `mario`, `mario3` and
+`shinobi` and tested on `mariostars` and on undisclosed games {cite:p}`Bersch2026-al`.
 
 Brain encoding can also be combined with models of the brain's own dynamics. Individual
 auto-regressive models of BOLD dynamics trained on movie watching kept improving with more
@@ -335,9 +337,10 @@ population-level variability, such as effects of age, sex or clinical status. Pa
 were healthy adults aged 31 to 47 at recruitment, and all were right-handed.
 
 **Held-out data.** The fMRI responses to season 7 of `friends` are withheld as a test set
-for benchmark challenges. `mariostars` and `mario3` are not yet publicly released; subsets
-of both will be released for the Algonauts Project 2027 Challenge, with other subsets serving
-as its validation set.
+for benchmark challenges. The fMRI responses of `mariostars` are withheld for all recorded
+levels, as the in-distribution test set of the Algonauts Project 2027 Challenge; its gameplay
+data are released. The `mario3` fMRI data are released as training data for the same
+challenge, as parcellated time series only {cite:p}`Bersch2026-al`.
 
 **Session-level irregularities.** The number, order and timing of runs vary across
 participants and sessions. A few sessions deviate from the planned design: in `movie10`,
