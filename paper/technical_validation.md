@@ -360,7 +360,8 @@ individual, behavioural performance, stimulus properties and participant safety.
 {numref}`tab-dataset-validation` lists these papers, grouped by the cognitive categories of
 {numref}`tab-cognitive-categories`, and their key findings are summarized below. Studies
 that use the data to answer research questions, such as benchmarks and brain encoding
-models, are reviewed separately in Usage Notes.
+models, are reviewed separately in Usage Notes. The one exception is the Algonauts 2027
+challenge paper, whose baseline model is the first validation of `mariostars` and `mario3`.
 
 :::{list-table} Dedicated validation papers for CNeuroMod datasets.
 :header-rows: 1
@@ -374,6 +375,10 @@ models, are reviewed separately in Usage Notes.
   - `shinobi`
   - {cite:t}`harel2026gamer`
   - Event-related maps, session-to-session reproducibility and decoding of in-game events
+* - 👾 Videogames
+  - `mario3`, `mariostars`
+  - {cite:t}`Bersch2026-al`
+  - Encoding baseline of the Algonauts 2027 challenge, trained on `mario`, `mario3` and `shinobi`, tested on `mariostars`
 * - 🔬 Taskscapes
   - `things`
   - {cite:t}`St-Laurent2026-zc`
@@ -416,6 +421,16 @@ Within-participant reproducibility of event responses across sessions was robust
 (r ≈ 0.25–0.55), even for rare events, while between-participant correlations were much
 lower, pointing to participant-specific signatures. Multivoxel patterns discriminated
 in-game events with accuracy typically around or above 90%.
+
+The baseline model of the Algonauts Project 2027 Challenge provides a first validation of
+`mariostars` and `mario3` {cite:p}`Bersch2026-al`. A ridge regression mapped features of the
+gameplay video, audio, controller actions and game events to fMRI responses in 1,134 brain
+parcels. Trained on `mario`, `mario3` and `shinobi`, it predicted the held-out `mariostars`
+responses with a mean correlation of r = 0.209 across parcels and participants. Gameplay
+and brain responses are therefore aligned well enough in `mariostars` for a model trained on
+other games to generalize to it. This evidence has limits: it is a single score, pooled over
+parcels and participants, and the model was tested on `mariostars` only. The support for
+`mario3` is indirect, as one of three training datasets.
 
 ### 🔬 Taskscapes
 
@@ -478,7 +493,8 @@ the controller independently from the open documentation.
 
 This section will be extended in future versions of this paper. Dedicated validation
 papers for `mario`, `mariostars` and Taskscape-WM (`multfs`) are in preparation, and others are planned.
-Until they are released, the remaining datasets, including all movie and story datasets,
+The `mariostars` paper will extend the first validation provided by the Algonauts 2027 baseline.
+Until these papers are released, the remaining datasets, including all movie and story datasets,
 are validated only by the common metrics reported above. Dedicated papers on the
 physiological recordings and on eye tracking are also in preparation and will validate
 signal quality and usable yield for these modalities. In addition, a common automated

@@ -186,8 +186,8 @@ layouts, enemies and items are essentially unchanged, while graphics and sound a
 redone for the Super Nintendo, so the dataset tests how brain and behavioural models generalize
 across visual and auditory renderings of the same game. There is no discovery phase: all
 sessions follow the `mario` practice design, with levels in pseudo-random order. The dataset is
-not yet publicly released: a subset of the fMRI data will be released for the Algonauts Project
-2027 Challenge, and another subset serves as the challenge's validation set.
+the in-distribution test set of the Algonauts Project 2027 Challenge {cite:p}`Bersch2026-al`:
+the gameplay data are released, while the fMRI responses are withheld for all recorded levels.
 
 ### mario3
 
@@ -200,9 +200,9 @@ order) was followed by a practice phase of levels in pseudo-random order. The ga
 character and core controls of `mario` but adds new mechanics, such as suits with new abilities,
 P-Switches and auto-scrolling levels, as well as longer and more varied levels, so the dataset
 tests how models generalize to new game mechanics. Unlike `mario` and `mariostars`, each life
-is stored as its own replay file. The dataset is not yet publicly released: a subset of the
-fMRI data will be released for the Algonauts Project 2027 Challenge, and another subset serves
-as the challenge's validation set.
+is stored as its own replay file. The fMRI data are released as training data for the Algonauts
+Project 2027 Challenge {cite:p}`Bersch2026-al`, as parcellated time series; the raw and
+fMRIPrep-preprocessed data are not yet publicly released.
 
 ### mario_eeg
 
